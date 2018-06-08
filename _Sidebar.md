@@ -1,0 +1,10 @@
+## English
+* Commands
+* Config
+  * 1.7.10
+  * 1.10.2
+## 中文
+* [指令列表](https://github.com/PinkaLulan/ShinColle/wiki/指令列表)
+* 配置文件
+  * 1.7.10
+  * 1.10.2
