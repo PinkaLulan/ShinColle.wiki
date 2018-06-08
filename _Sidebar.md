@@ -1,5 +1,5 @@
 ## English
-* Commands
+* [Commands](https://github.com/PinkaLulan/ShinColle/wiki/Commands)
 * Config
   * 1.7.10
   * 1.10.2
